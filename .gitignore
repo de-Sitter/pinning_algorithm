@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Large or proprietary first-principles artifacts.
+runs/
+data_outputs/
+WAVECAR
+CHGCAR
+OUTCAR
+vasprun.xml
+POTCAR*
+*.sbatch.out
+*.slurm
+examples/*/_toy_run/
