@@ -4,6 +4,7 @@ title: "Pinning Algorithm: first-principles quantum-spectral vortex pinning"
 type: software
 version: 2.0.0
 date-released: 2026-08-04
+doi: 10.5281/zenodo.21790252
 license: MIT
 repository-code: "https://github.com/de-Sitter/pinning_algorithm"
 url: "https://github.com/de-Sitter/pinning_algorithm"
