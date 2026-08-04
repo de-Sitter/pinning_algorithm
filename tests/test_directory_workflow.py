@@ -102,6 +102,8 @@ def test_directory_workflow_runs_from_vasp_and_wannier90_dirs(tmp_path: Path) ->
     assert summary["patch_summary"]["missing_clean_atom_count"] == 1
     assert summary["overlap_mode"] == "identity"
     assert summary["strict_paw_overlap"] is False
+    assert summary["production_use_allowed"] is False
+    assert len(summary["production_gate_failures"]) == 3
     assert np.isfinite(summary["pinning_energy_mev"])
     assert np.isfinite(summary["local_point_force_pn"])
     assert (output_dir / "summary.json").exists()
@@ -117,5 +119,5 @@ def test_cli_run_writes_summary(tmp_path: Path) -> None:
     assert exit_code == 0
     payload = json.loads((output_dir / "summary.json").read_text(encoding="utf-8"))
     assert payload["patch_summary"]["missing_clean_atom_count"] == 1
+    assert payload["production_use_allowed"] is False
     assert "pinning_energy_mev" in payload
-

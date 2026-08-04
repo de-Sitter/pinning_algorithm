@@ -188,6 +188,7 @@ def main() -> None:
     config_path = _prepare_toy_directories()
     summary = run_workflow(config_path, RUN_ROOT / "results")
     print("FeSe Fe-vacancy directory workflow")
+    print("production use allowed: false (directory smoke test)")
     print(f"input root: {RUN_ROOT}")
     print(f"missing Fe atoms: {summary['patch_summary']['missing_clean_atom_count']}")
     print(f"overlap mode: {summary['overlap_mode']}")

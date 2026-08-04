@@ -1,14 +1,14 @@
-# Template for a one-command FeSe Fe-vacancy workflow.
+# Template for the non-production FeSe Fe-vacancy directory smoke workflow.
 #
 # Replace the four input directories with the reviewer's local VASP/Wannier90
 # paths, then run:
 #
 #   pinning-workflow run examples/fese_fe_vacancy/config.yaml --output results/fese_fe_vacancy
 #
-# In strict production mode, replace overlap.mode with npz-blocks and provide
-# PAW-corrected clean-defect S_dc blocks.  identity mode is useful for checking
-# the directory plumbing, but it is not the generalized-S result used in the
-# paper.
+# Supplying PAW-corrected S_dc blocks improves the overlap model, but this
+# command still uses onsite pairing and an unprojected toy free-energy layer.
+# It never becomes the production algorithm used in the paper; use
+# production_manifest.template.yaml with pinning-production for that workflow.
 system: FeSe Fe vacancy
 
 inputs:
@@ -49,7 +49,7 @@ workflow:
 
 overlap:
   mode: identity
-  # Strict mode example:
+  # Supplied-overlap smoke-test example:
   # mode: npz-blocks
   # path: /path/to/paw_sdc_blocks.npz
 
@@ -58,4 +58,3 @@ pairing:
   no_vortex_delta_ev: 0.0040
   vortex_patch_factor: 0.60
   no_vortex_patch_factor: 0.85
-

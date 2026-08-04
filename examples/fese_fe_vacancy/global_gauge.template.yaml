@@ -1,0 +1,20 @@
+localized_basis_id: defect-localized-checkpoint-gauge
+clean_host_basis_id: clean-matched-host-localized-gauge
+final_basis_id: defect-global-boundary-matched-gauge
+
+# Both NPZ archives use keys R_dx_dy_dz, for example R_0_0_0 and R_1_0_0.
+# The clean archive has already been restricted and ordered to the matched-host
+# orbitals corresponding to the defect basis.
+defect_hoppings: /path/to/defect_hoppings_localized.npz
+clean_host_hoppings: /path/to/clean_matched_host_hoppings.npz
+boundary_indices: /path/to/boundary_orbital_indices.npy
+
+# Square S_dc(R=0) block in the same defect-row/clean-host-column ordering.
+# It provides only a deterministic polar initialization; the optimization
+# objective contains Hamiltonian mismatch alone.
+host_cross_overlap: /path/to/s_dc_r0_matched_host.npy
+initialization_singular_value_tolerance: 1.0e-12
+
+max_iterations: 300
+gradient_tolerance: 1.0e-10
+relative_tolerance: 1.0e-12

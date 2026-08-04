@@ -1,0 +1,52 @@
+schema_version: "2.0"
+system: FeSe Fe vacancy
+
+method:
+  target_count: 5200
+  target_occupied_per_spin: REPLACE_WITH_PROJECTED_OCCUPANCY
+  smearing_ev: 0.0001
+  delta0_ev: 0.0055
+  coupling_spectrum:
+    path: /path/to/clean_kmesh_eigenvalues_ev.npy
+  coupling_normalization: REPLACE_WITH_NKX_TIMES_NKY_TIMES_NORB
+  record_input_sha256: false
+
+provenance:
+  localized_wannier_basis_orthonormal: true
+  lowdin_applied: false
+  paw_generalized_overlap: true
+  paw_all_electron_pairing: true
+  full_bvk_pairing_domain: true
+  same_fixed_global_q_all_cases: true
+  global_q_objective: boundary_hamiltonian_mismatch_only
+  delta_transform: Q_dagger_Delta_Q_star
+  pairing_scope: paw_dense_defect_patch__diagonal_clean_exterior__zero_realspace_cross_pairing
+
+origins:
+  origin_0_0: &origin_template
+    hamiltonian: {path: /path/to/origin_0_0/h0.npy, basis_id: final_global_origin_0_0}
+    overlap: {path: /path/to/origin_0_0/s.npy, basis_id: final_global_origin_0_0}
+    vortex_pairing: {path: /path/to/origin_0_0/delta_v.npy, basis_id: final_global_origin_0_0}
+    no_vortex_pairing: {path: /path/to/origin_0_0/delta_n.npy, basis_id: final_global_origin_0_0}
+  origin_1_1:
+    hamiltonian: {path: /path/to/origin_1_1/h0.npy, basis_id: final_global_origin_1_1}
+    overlap: {path: /path/to/origin_1_1/s.npy, basis_id: final_global_origin_1_1}
+    vortex_pairing: {path: /path/to/origin_1_1/delta_v.npy, basis_id: final_global_origin_1_1}
+    no_vortex_pairing: {path: /path/to/origin_1_1/delta_n.npy, basis_id: final_global_origin_1_1}
+  origin_2_2:
+    hamiltonian: {path: /path/to/origin_2_2/h0.npy, basis_id: final_global_origin_2_2}
+    overlap: {path: /path/to/origin_2_2/s.npy, basis_id: final_global_origin_2_2}
+    vortex_pairing: {path: /path/to/origin_2_2/delta_v.npy, basis_id: final_global_origin_2_2}
+    no_vortex_pairing: {path: /path/to/origin_2_2/delta_n.npy, basis_id: final_global_origin_2_2}
+  origin_3_3:
+    hamiltonian: {path: /path/to/origin_3_3/h0.npy, basis_id: final_global_origin_3_3}
+    overlap: {path: /path/to/origin_3_3/s.npy, basis_id: final_global_origin_3_3}
+    vortex_pairing: {path: /path/to/origin_3_3/delta_v.npy, basis_id: final_global_origin_3_3}
+    no_vortex_pairing: {path: /path/to/origin_3_3/delta_n.npy, basis_id: final_global_origin_3_3}
+
+observables:
+  pinned_origin: origin_3_3
+  reference_origin: origin_1_1
+  near_origin: origin_2_2
+  near_distance_angstrom: 33.1350237664
+  line_length_angstrom: 5.5

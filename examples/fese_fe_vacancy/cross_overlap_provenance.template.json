@@ -1,0 +1,6 @@
+{
+  "production_use_allowed": true,
+  "paw_all_electron": true,
+  "same_wavefunction_gauge": true,
+  "matrix_definition": "M_dc(k)=<psi_defect(k)|psi_clean(k)>_PAW_all_electron"
+}

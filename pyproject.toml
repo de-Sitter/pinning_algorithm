@@ -4,12 +4,29 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pinning-algorithm"
-version = "0.1.0"
+version = "2.0.0"
 description = "Generic workflow primitives for first-principles vortex-pinning calculations around arbitrary point defects."
 readme = "README.md"
 requires-python = ">=3.9"
 authors = [
-  { name = "Pinning workflow authors" }
+  { name = "Haozhe Shi" },
+  { name = "Yuncheng Xie" },
+  { name = "Tong Zhang" },
+  { name = "Weibin Chu" },
+  { name = "Xin-Gao Gong" }
+]
+license = { file = "LICENSE" }
+keywords = ["superconductivity", "vortex pinning", "Bogoliubov-de Gennes", "Wannier90", "PAW"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Physics"
 ]
 dependencies = [
   "numpy>=1.23",
@@ -19,9 +36,20 @@ dependencies = [
 
 [project.scripts]
 pinning-workflow = "pinning_algorithm.cli:main"
+pinning-unk-delta = "pinning_algorithm.unk_delta:main"
+pinning-production = "pinning_algorithm.production_cli:main"
+pinning-paw-delta-translation = "pinning_algorithm.paw_delta:main"
+pinning-paw-delta-reduce = "pinning_algorithm.paw_delta_reduce:main"
+pinning-paw-delta-rotate = "pinning_algorithm.paw_delta_rotate:main"
+pinning-cross-overlap = "pinning_algorithm.cross_overlap:main"
 
 [project.optional-dependencies]
-test = ["pytest>=7.0"]
+test = ["pytest>=7.0", "build>=1.0"]
+
+[project.urls]
+Homepage = "https://github.com/de-Sitter/pinning_algorithm"
+Repository = "https://github.com/de-Sitter/pinning_algorithm.git"
+Issues = "https://github.com/de-Sitter/pinning_algorithm/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -1,0 +1,38 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "affiliation": "Fudan University",
+      "name": "Shi, Haozhe"
+    },
+    {
+      "affiliation": "Fudan University",
+      "name": "Xie, Yuncheng"
+    },
+    {
+      "affiliation": "Fudan University",
+      "name": "Zhang, Tong"
+    },
+    {
+      "affiliation": "Fudan University",
+      "name": "Chu, Weibin"
+    },
+    {
+      "affiliation": "Fudan University",
+      "name": "Gong, Xin-Gao"
+    }
+  ],
+  "description": "Material-independent implementation of the first-principles quantum-spectral workflow for elementary vortex pinning by arbitrary point defects. Version 2.0 includes PAW cross-overlap projection, full-BvK PAW all-electron pairing, mismatch-only global gauge optimization, generalized normal-state projection, common-cutoff exact BdG free energies, counterterms, and elementary force extraction.",
+  "keywords": [
+    "superconductivity",
+    "vortex pinning",
+    "Bogoliubov-de Gennes",
+    "Wannier90",
+    "projector augmented wave",
+    "first principles"
+  ],
+  "license": "MIT",
+  "title": "Pinning Algorithm: first-principles quantum-spectral vortex pinning",
+  "upload_type": "software",
+  "version": "2.0.0"
+}

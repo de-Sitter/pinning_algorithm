@@ -203,6 +203,13 @@ def run_workflow(config_path: str | Path, output_dir: str | Path) -> dict[str, A
     line_force_n_per_m = point_force_pn * 1.0e-2 / c_axis_angstrom
 
     summary = {
+        "kind": "pinning_algorithm_directory_smoke_workflow_v1",
+        "production_use_allowed": False,
+        "production_gate_failures": [
+            "Pairing is a configured onsite model rather than a full-BvK PAW all-electron matrix.",
+            "The normal problem is not projected with a common physical cutoff and occupancy-derived chemical potential.",
+            "The counterterm is not evaluated from the projected pairing Frobenius norm and g(Ec).",
+        ],
         "system": config.get("system", "point-defect-workflow"),
         "overlap_mode": overlap_mode,
         "strict_paw_overlap": overlap_mode != "identity",
@@ -224,4 +231,3 @@ def run_workflow(config_path: str | Path, output_dir: str | Path) -> dict[str, A
     _write_rows_csv(output_root / "origin_free_energies.csv", rows)
     (output_root / "summary.json").write_text(json.dumps(summary, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     return summary
-

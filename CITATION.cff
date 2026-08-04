@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the software release and the accompanying paper."
+title: "Pinning Algorithm: first-principles quantum-spectral vortex pinning"
+type: software
+version: 2.0.0
+date-released: 2026-08-04
+license: MIT
+repository-code: "https://github.com/de-Sitter/pinning_algorithm"
+url: "https://github.com/de-Sitter/pinning_algorithm"
+authors:
+  - family-names: Shi
+    given-names: Haozhe
+    affiliation: "Fudan University"
+  - family-names: Xie
+    given-names: Yuncheng
+    affiliation: "Fudan University"
+  - family-names: Zhang
+    given-names: Tong
+    affiliation: "Fudan University"
+  - family-names: Chu
+    given-names: Weibin
+    affiliation: "Fudan University"
+  - family-names: Gong
+    given-names: Xin-Gao
+    affiliation: "Fudan University"
+keywords:
+  - superconductivity
+  - vortex pinning
+  - Bogoliubov-de Gennes
+  - Wannier90
+  - projector augmented wave
+  - first-principles calculation
+preferred-citation:
+  type: article
+  title: "First-Principles Quantum-Spectral Framework for Elementary Vortex Pinning in Superconductors"
+  year: 2026
+  authors:
+    - family-names: Shi
+      given-names: Haozhe
+    - family-names: Xie
+      given-names: Yuncheng
+    - family-names: Zhang
+      given-names: Tong
+    - family-names: Chu
+      given-names: Weibin
+    - family-names: Gong
+      given-names: Xin-Gao

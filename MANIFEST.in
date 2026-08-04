@@ -1,0 +1,12 @@
+include LICENSE
+include README.md
+include CHANGELOG.md
+include CITATION.cff
+include .zenodo.json
+include .gitignore
+recursive-include .github *.yml
+recursive-include docs *.md
+recursive-include examples *.py *.yaml *.json
+recursive-include tests *.py
+global-exclude *.npy *.npz *.h5 *.hdf5
+global-exclude WAVECAR CHGCAR OUTCAR vasprun.xml POTCAR* UNK* *.chk

@@ -1,0 +1,52 @@
+{
+  "profiles": [
+    {
+      "name": "no_vortex",
+      "mode": "no_vortex",
+      "delta0_ev": 0.0055,
+      "impurity_center_xy_angstrom": [12.69125, 10.73875],
+      "impurity_strength": 1.0,
+      "impurity_length_angstrom": 3.9
+    },
+    {
+      "name": "origin_0_0_vortex",
+      "mode": "vortex",
+      "delta0_ev": 0.0055,
+      "impurity_center_xy_angstrom": [12.69125, 10.73875],
+      "impurity_strength": 1.0,
+      "impurity_length_angstrom": 3.9,
+      "vortex_center_xy_angstrom": [82.98125, 81.02875],
+      "coherence_length_angstrom": 20.0
+    },
+    {
+      "name": "origin_1_1_vortex",
+      "mode": "vortex",
+      "delta0_ev": 0.0055,
+      "impurity_center_xy_angstrom": [12.69125, 10.73875],
+      "impurity_strength": 1.0,
+      "impurity_length_angstrom": 3.9,
+      "vortex_center_xy_angstrom": [59.55125, 57.59875],
+      "coherence_length_angstrom": 20.0
+    },
+    {
+      "name": "origin_2_2_vortex",
+      "mode": "vortex",
+      "delta0_ev": 0.0055,
+      "impurity_center_xy_angstrom": [12.69125, 10.73875],
+      "impurity_strength": 1.0,
+      "impurity_length_angstrom": 3.9,
+      "vortex_center_xy_angstrom": [36.12125, 34.16875],
+      "coherence_length_angstrom": 20.0
+    },
+    {
+      "name": "origin_3_3_vortex",
+      "mode": "vortex",
+      "delta0_ev": 0.0055,
+      "impurity_center_xy_angstrom": [12.69125, 10.73875],
+      "impurity_strength": 1.0,
+      "impurity_length_angstrom": 3.9,
+      "vortex_center_xy_angstrom": [12.69125, 10.73875],
+      "coherence_length_angstrom": 20.0
+    }
+  ]
+}
