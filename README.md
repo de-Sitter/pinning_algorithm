@@ -1,7 +1,7 @@
 # Pinning Algorithm
 
 [![CI](https://github.com/de-Sitter/pinning_algorithm/actions/workflows/ci.yml/badge.svg)](https://github.com/de-Sitter/pinning_algorithm/actions/workflows/ci.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20951165.svg)](https://doi.org/10.5281/zenodo.20951165)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21872387.svg)](https://doi.org/10.5281/zenodo.21872387)
 
 Generic code for the first-principles quantum-spectral calculation of
 elementary vortex pinning by an arbitrary point defect. The implementation is
@@ -204,5 +204,7 @@ Citation metadata are in `CITATION.cff`. Release-specific metadata are in
 `.zenodo.json`. The code is distributed under the MIT License; VASP, Wannier90,
 and pseudopotential licenses remain separate.
 
-The latest archived release is available through the persistent
-[Zenodo concept DOI 10.5281/zenodo.20951165](https://doi.org/10.5281/zenodo.20951165).
+Version 2.1.0 is archived at
+[Zenodo DOI 10.5281/zenodo.21872387](https://doi.org/10.5281/zenodo.21872387).
+The persistent concept DOI for all versions is
+[10.5281/zenodo.20951165](https://doi.org/10.5281/zenodo.20951165).

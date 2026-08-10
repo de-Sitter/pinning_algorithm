@@ -50,7 +50,7 @@ test = ["pytest>=7.0", "build>=1.0"]
 Homepage = "https://github.com/de-Sitter/pinning_algorithm"
 Repository = "https://github.com/de-Sitter/pinning_algorithm.git"
 Issues = "https://github.com/de-Sitter/pinning_algorithm/issues"
-DOI = "https://doi.org/10.5281/zenodo.20951165"
+DOI = "https://doi.org/10.5281/zenodo.21872387"
 
 [tool.setuptools.packages.find]
 where = ["src"]
