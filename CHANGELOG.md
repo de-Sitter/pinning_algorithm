@@ -2,6 +2,24 @@
 
 All notable changes to this project are documented here.
 
+## 2.1.0 - 2026-08-10
+
+### Added
+
+- Validated, plot-ready CSV results for the five mainline `lambda=0` systems:
+  FeSe Fe/Se vacancies, FeSe Cu substitution, and FeTe Fe/Te vacancies.
+- Symmetric four-case Nambu DOS, cutoff convergence through `1 eV`, and
+  impurity-gap-suppression controls with portable provenance hashes.
+- Release-data tests for manifest/checksum integrity, private-path removal,
+  DOS symmetry, energy-component closure, and validation status.
+
+### Changed
+
+- Release archives now contain compact derived paper data while continuing to
+  exclude licensed and large raw VASP/Wannier/PAW/BdG artifacts.
+- DOI-facing metadata uses the stable Zenodo concept DOI so it resolves to the
+  latest published software version.
+
 ## 2.0.0 - 2026-08-04
 
 ### Added

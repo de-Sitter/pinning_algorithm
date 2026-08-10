@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pinning-algorithm"
-version = "2.0.0"
+version = "2.1.0"
 description = "Generic workflow primitives for first-principles vortex-pinning calculations around arbitrary point defects."
 readme = "README.md"
 requires-python = ">=3.9"
@@ -50,7 +50,7 @@ test = ["pytest>=7.0", "build>=1.0"]
 Homepage = "https://github.com/de-Sitter/pinning_algorithm"
 Repository = "https://github.com/de-Sitter/pinning_algorithm.git"
 Issues = "https://github.com/de-Sitter/pinning_algorithm/issues"
-DOI = "https://doi.org/10.5281/zenodo.21790252"
+DOI = "https://doi.org/10.5281/zenodo.20951165"
 
 [tool.setuptools.packages.find]
 where = ["src"]

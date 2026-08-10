@@ -1,0 +1,6 @@
+System,system_slug,cutoff_rows,DOS_rows,DOS_curves,target_5200_replay_error_meV,tail_0p8_to_1eV_range_meV,DOS_symmetry_max_abs_states_per_eV,max_BdG_particle_hole_error_eV,status,production_use_allowed
+FeSe Fe vacancy,fese_fevac,21,2001,4,-1.5913004247636309e-09,0.004054027118254311,0.0,1.2733568643952253e-09,passed,true
+FeSe Se vacancy,fese_sevac,21,2001,4,2.2653345865819574e-10,0.008580680334796753,0.0,1.3156142841808105e-14,passed,true
+FeSe Cu substitution,fese_cu,21,2001,4,-6.826628151657133e-10,0.011556677615795152,0.0,1.3655743202889425e-14,passed,true
+FeTe Fe vacancy,fete_fevac,21,2001,4,-6.82595313605816e-10,0.02272084031670829,0.0,1.176836406102666e-14,passed,true
+FeTe Te vacancy,fete_tevac,21,2001,4,1.3606893389805919e-12,0.06386478685183228,0.0,1.2323475573339238e-14,passed,true

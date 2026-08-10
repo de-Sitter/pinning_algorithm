@@ -5,7 +5,7 @@ Wannier, and scheduler steps should adapt their outputs into the structures
 and tight-binding models defined here.
 """
 
-__version__ = "2.0.0"
+__version__ = "2.1.0"
 
 from .bdg import (
     BdGFreeEnergy,

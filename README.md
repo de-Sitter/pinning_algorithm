@@ -1,14 +1,14 @@
 # Pinning Algorithm
 
 [![CI](https://github.com/de-Sitter/pinning_algorithm/actions/workflows/ci.yml/badge.svg)](https://github.com/de-Sitter/pinning_algorithm/actions/workflows/ci.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21790252.svg)](https://doi.org/10.5281/zenodo.21790252)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20951165.svg)](https://doi.org/10.5281/zenodo.20951165)
 
 Generic code for the first-principles quantum-spectral calculation of
 elementary vortex pinning by an arbitrary point defect. The implementation is
 material independent: vacancies, substitutions, interstitials, and defects
 that change the local orbital count use the same mathematical workflow.
 
-Version 2.0 implements the production conventions used by the revised paper:
+Version 2.1 implements the production conventions used by the revised paper:
 
 - independent clean and defect DFT/Wannier bases connected by a PAW cross
   overlap and a generalized normal problem `H C = S C E`;
@@ -24,8 +24,31 @@ Version 2.0 implements the production conventions used by the revised paper:
   `Omega_ct = inv_g(Ec) ||Delta_projected||_F^2`;
 - the four-position vortex-insertion subtraction and elementary pinning force.
 
-No VASP source, POTCAR, raw DFT/Wannier output, or paper result table is
-distributed in this repository.
+No VASP source, POTCAR, or raw DFT/Wannier output is distributed in this
+repository. Compact, plot-ready paper results are included as CSV files.
+
+## Paper Data
+
+The latest five-system results computed with the mismatch-only (`lambda=0`)
+global gauge are in [`data/main5_lambda0`](data/main5_lambda0). The package
+contains:
+
+- one symmetric four-case Nambu DOS table for each system;
+- quasiparticle, counterterm, and total pinning-energy convergence through
+  `1 eV` for each system;
+- production and `s_a(r)=1` impurity-gap-suppression controls;
+- validation metrics, source hashes, a manifest, and file checksums.
+
+Start with [`data/main5_lambda0/README.md`](data/main5_lambda0/README.md) and
+[`EXPORT_SPEC.md`](data/main5_lambda0/EXPORT_SPEC.md). Verify the archived
+files from that directory with:
+
+```bash
+sha256sum -c final_checksums.sha256
+```
+
+The CSVs are derived numerical products. They do not include licensed inputs
+or the large raw VASP, Wannier90, UNK, PAW-projector, and BdG intermediates.
 
 ## Two Execution Levels
 
@@ -170,6 +193,7 @@ src/pinning_algorithm/
   production.py          projected normal/BdG/free-energy mathematics
   production_runner.py   strict manifest runner and output validation
 examples/fese_fe_vacancy/
+data/main5_lambda0/    validated lambda=0 paper plotting data
 tests/
 docs/
 ```
@@ -180,5 +204,5 @@ Citation metadata are in `CITATION.cff`. Release-specific metadata are in
 `.zenodo.json`. The code is distributed under the MIT License; VASP, Wannier90,
 and pseudopotential licenses remain separate.
 
-Version 2.0.0 is archived at
-[Zenodo DOI 10.5281/zenodo.21790252](https://doi.org/10.5281/zenodo.21790252).
+The latest archived release is available through the persistent
+[Zenodo concept DOI 10.5281/zenodo.20951165](https://doi.org/10.5281/zenodo.20951165).
